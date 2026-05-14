@@ -1,0 +1,405 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-primary: #06031a;
+    --bg-secondary: #1b0f2f;
+    --red: #b10f1f;
+    --light: #f4f4f4;
+    --gray: #c7c7c7;
+    --card: rgba(18, 12, 36, 0.95);
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(90deg, #02051f 0%, #530008 100%);
+    color: var(--light);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    background: #02081f;
+    border-bottom: 1px solid #3f0b18;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: var(--light);
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.menu a {
+    color: var(--light);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ff5b5b;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero img {
+    width: 230px;
+    margin: 0 auto 2rem;
+}
+
+.hero h1 {
+    font-size: 5rem;
+    font-weight: normal;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    font-weight: normal;
+    color: rgb(247, 123, 123);
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero p {
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    color: var(--gray);
+}
+
+.buttons {
+    margin-top: 2rem;
+}
+
+.btn {
+    padding: 0.9rem 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #e53935;
+}
+
+.btn-secondary {
+    background: #071d49;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* CARDS */
+.cards {
+    padding: 4rem 0;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.card {
+    background: var(--card);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+.card h3 {
+    margin: 1rem 0;
+    font-size: 1.8rem;
+}
+
+.card p {
+    color: var(--gray);
+}
+
+/* SECTION */
+.section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title h2 {
+    font-size: 4rem;
+    font-weight: normal;
+}
+
+.sub-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.sub-title h2 {
+    font-size: 3rem;
+    font-weight: normal;
+}
+
+.section-title p {
+    color: var(--gray);
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+.line {
+    width: 150px;
+    height: 4px;
+    background: #ff3131;
+    margin: 1rem auto;
+}
+
+.content-box {
+    background: rgba(17, 10, 33, 0.95);
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 0, 0, 0.2);
+    margin-bottom: 2rem;
+}
+
+.content-box h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.chapter {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.chapter-number {
+    min-width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    background: #b42b38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.quote {
+    text-align: center;
+    font-style: italic;
+    padding: 4rem 1rem;
+}
+
+.quote p {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.quote-section {
+    padding: 120px 20px;
+    background: linear-gradient(90deg, #09051f 0%, #09051f 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote-container {
+    max-width: 900px;
+    text-align: center;
+}
+
+.quote-container p {
+    font-size: 2rem;
+    line-height: 1.7;
+    font-style: italic;
+    color: #f5f5f5;
+
+    margin-bottom: 30px;
+
+    position: relative;
+
+    animation: fadeUp 1s ease;
+}
+
+.quote-container span {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #9d95d4;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+
+/* FOOTER */
+footer {
+    background: #071126;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+}
+
+footer p {
+    color: #9d95d4;
+}
+
+/*-----SINOPSE-----*/
+.topics-section {
+    padding: 5rem 0;
+    background: linear-gradient(90deg,
+            #3a0714 0%,
+            #09051f 100%);
+
+    color: #f5f5f5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CARDS */
+.topics-card {
+    background: linear-gradient(90deg, #3a0714 0%, #09051f 100%);
+    border: 1px solid rgba(255, 60, 60, 0.25);
+    border-radius: 20px;
+    padding: 3rem;
+    margin-bottom: 4rem;
+}
+
+.modern-section {
+    background: linear-gradient(96deg, rgba(77, 6, 6, 1) 36%, rgba(1, 6, 27, 1) 100%);
+    border: 1.2px solid rgba(255, 60, 60, 0.25);
+    border-radius: 20px;
+    padding: 3rem;
+    margin-bottom: 4rem;
+}
+
+/* TITULOS */
+.titulo-tema {
+    margin-bottom: 2rem;
+}
+
+.titulo-tema h2 {
+    font-size: 3rem;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* LISTA PRINCIPAL */
+.topics-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.topic-item {
+    border-left: 3px solid #ff3d3d;
+    padding-left: 1rem;
+}
+
+.topic-item h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.topic-item p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #d5d5d5;
+}
+
+/* RELEVÂNCIA */
+.modern-text {
+    text-align: center;
+
+    max-width: 900px;
+
+    margin: 0 auto 3rem;
+
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.modern-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+}
+
+.modern-grid ul {
+    padding-left: 1.5rem;
+}
+
+.modern-grid li {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+/* CITAÇÃO */
+.quote-box {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.quote-box blockquote p {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.quote-box cite {
+    color: #8f8fda;
+    font-style: italic;
+    font-size: 1.1rem;
+}
